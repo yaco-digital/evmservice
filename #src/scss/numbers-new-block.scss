@@ -1,0 +1,44 @@
+.numbers-new-block {
+   position: relative;
+   padding: 70px 0;
+}
+
+.numbers-new-cards {
+   display: flex;
+   flex-wrap: wrap;
+   margin: -10px;
+
+   &__item {
+      width: calc(33.33% - 20px);
+      margin: 10px;
+      border-radius: 4px;
+      border: 2px solid var(--bg-color);
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+   }
+
+   &__value {
+      color: var(--mint-color);
+      font-size: 50px;
+      line-height: 50px;
+      font-weight: 700;
+   }
+
+   &__title {
+      color: var(--black-color);
+      font-size: 20px;
+      line-height: 26px;
+      font-weight: 700;
+      margin-top: 20px;
+   }
+
+   &__text {
+      color: #555555;
+      font-size: 16px;
+      line-height: 24px;
+      font-weight: 400;
+      margin-top: 10px;
+      margin-bottom: 0;
+   }
+}

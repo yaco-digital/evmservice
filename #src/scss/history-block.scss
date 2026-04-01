@@ -1,0 +1,112 @@
+.history-block {
+   position: relative;
+   padding: 70px 0;
+}
+
+.history-cards {
+   position: relative;
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+
+   &:before {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 5px;
+      width: 3px;
+      background: var(--bg-color);
+      border-radius: 250px;
+   }
+
+   &__item {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+   }
+
+   &__year {
+      color: var(--blue-color);
+      font-size: 50px;
+      line-height: 100%;
+      font-weight: 400;
+      position: relative;
+      padding-left: 40px;
+      width: 180px;
+      flex: 0 0 auto;
+
+      &:before {
+         content: '';
+         width: 12px;
+         height: 12px;
+         border-radius: 250px;
+         background: var(--mint-color);
+         position: absolute;
+         left: 0;
+         top: 50%;
+         transform: translateY(-50%);
+      }
+   }
+
+   &__body {
+      display: flex;
+      flex: 1 1 auto;
+      gap: 60px;
+      padding: 30px;
+      border-radius: 4px;
+      background: var(--bg-color);
+   }
+
+   &__content {
+      color: var(--black-color);
+      font-size: 18px;
+      line-height: 28px;
+      flex: 1 1 auto;
+
+      ul {
+         margin: 15px 0;
+         padding-left: 15px;
+
+         &:last-child {
+            margin: 0;
+         }
+
+         li {
+            margin: 4px 0;
+            list-style: disc;
+
+            &::marker {
+               font-size: 12px;
+               color: var(--blue-color);
+            }
+         }
+      }
+   }
+
+   &__title {
+      color: var(--black-color);
+      font-size: 22px;
+      line-height: 28px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      display: block;
+   }
+
+   &__image {
+      width: 360px;
+      min-height: 170px;
+      flex: 0 0 auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      border-radius: 6px;
+
+      img {
+         width: 100%;
+         height: 100%;
+         object-fit: cover;
+      }
+   }
+}

@@ -1,0 +1,252 @@
+.services-area-block {
+	position: relative;
+	padding: 70px 0;
+	background: #fff;
+}
+
+.services-area-wrap {
+	display: flex;
+	gap: 30px;
+}
+
+.services-area-tabs {
+	width: 300px;
+	flex: 0 0 auto;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	&__item {
+		position: relative;
+	}
+	&__button {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		border: 2px solid #EFF5FF;
+		padding: 20px;
+		border-radius: 4px;
+		cursor: pointer;
+		font-size: 18px;
+		font-weight: 600;
+		color: #212121;
+		transition: all .3s ease;
+		&:hover {
+			background: #EFF5FF;
+		}
+		&.active {
+			background: #457ADF;
+			border-color: #457ADF;
+			color: #fff;
+		}
+	}
+}
+
+.services-area-tabs-content {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	&__item {
+		position: relative;
+		overflow: hidden;
+		transition: all .3s ease;
+		&:not(.show) {
+			opacity: 0;
+			visibility: hidden;
+			height: 0;
+		}
+	}
+}
+
+.services-area-card {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	gap: 30px;
+	padding: 30px;
+	background: #EFF5FF;
+	border-radius: 4px;
+	&__content {
+		width: 55%;
+		display: flex;
+		flex-direction: column;
+	}
+	&__title {
+		color: #212121;
+		font-size: 22px;
+		line-height: 24px;
+		font-weight: 700;
+	}
+	&__desc {
+		color: #212121;
+		font-size: 18px;
+		line-height: 24px;
+		margin-top: 5px;
+	}
+	&__list {
+		display: flex;
+		flex-direction: column;
+		padding-left: 20px;
+		margin-top: 20px;
+		li {
+			list-style: disc;
+			font-size: 18px;
+			line-height: 28px;
+			font-weight: 400;
+			margin: 4px 0;
+			&::marker {
+				color: #457ADF;
+				font-size: 20px;
+			}
+		}
+	}
+	&__numbers {
+		width: calc(45% - 30px);
+		flex: 1 1 auto;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 20px;
+		&-item {
+			width: calc(50% - 10px);
+			display: flex;
+			flex-direction: column;
+			gap: 10px;
+		}
+		&-value {
+			font-size: 28px;
+			line-height: 32px;
+			font-weight: 700;
+			color: #33D09D;
+			margin: 0;
+		}
+		&-text {
+			color: #212121;
+			font-size: 18px;
+			line-height: 24px;
+			font-weight: 400;
+			margin: 0;
+		}
+	}
+	&__benefits {
+		width: 60%;
+		margin-top: auto;
+		padding: 10px;
+		background: #fff;
+		border-radius: 4px;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px 20px;
+		&-item {
+			display: flex;
+			align-items: center;
+			gap: 5px;
+		}
+		&-icon {
+			content: '';
+			width: 20px;
+			height: 20px;
+			flex: 0 0 auto;
+			display: block;
+			background: url('../img/icons/check-star.svg') center center / contain no-repeat;
+		}
+		&-text {
+			color: #212121;
+			font-size: 15px;
+			line-height: 20px;
+			font-weight: 400;
+			margin: 0;
+		}
+	}
+	&__image {
+		width: calc(40% - 30px);
+		flex: 1 1 auto;
+		margin-right: -30px;
+		margin-bottom: -30px;
+		margin-top: -30px;
+		display: flex;
+		justify-content: flex-end;
+		align-items: flex-end;
+		img {
+			max-width: 100%;
+			max-height: 100%;
+			object-fit: contain;
+		}
+	}
+}
+
+@media all and (max-width: 1250px) {
+	.services-area-card__content {
+		width: 100%;
+	}
+	.services-area-card__numbers {
+		width: 100%;
+	}
+	.services-area-card__numbers-item {
+		width: calc(33.33% - 20px);
+	}
+	.services-area-card__image {
+		margin-top: 0;
+	}
+}
+
+@media all and (max-width: 930px) {
+	.services-area-wrap {
+		flex-direction: column;
+		gap: 10px;
+	}
+	.services-area-tabs {
+		width: 100%;
+		flex-direction: row;
+		justify-content: center;
+		flex-wrap: wrap;
+		padding: 5px 0;
+	}
+	.services-area-tabs__item {
+		flex: 0 0 auto;
+	}
+	.services-area-tabs__button {
+		padding: 12px 10px;
+		font-size: 14px;
+	}
+}
+
+@media all and (max-width: 600px) {
+	.services-area-card__image {
+		order: -1;
+		margin-right: auto;
+		margin-bottom: 0;
+		justify-content: center;
+		align-items: center;
+		flex: 0 0 auto;
+		width: 150px;
+		height: auto;
+	}
+	.services-area-card {
+		padding: 20px;
+		gap: 20px;
+	}
+	.services-area-card__title {
+		font-size: 20px;
+	}
+	.services-area-card__desc {
+		font-size: 16px;
+		line-height: 22px;
+	}
+	.services-area-card__list li {
+		font-size: 16px;
+		line-height: 22px;
+	}
+	.services-area-card__numbers-item {
+		width: calc(50% - 20px);
+		gap: 5px;
+	}
+	.services-area-card__numbers-text {
+		font-size: 16px;
+	}
+	.services-area-card__numbers-value {
+		font-size: 24px;
+		line-height: 26px;
+	}
+	.services-area-card__benefits {
+		width: 100%;
+	}
+}
