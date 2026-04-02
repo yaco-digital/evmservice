@@ -151,3 +151,42 @@
       }
    }
 }
+
+@media all and (max-width: 1250px) {
+   .s-modules-cards__item {
+      width: calc(50% - 20px);
+   }
+}
+
+@media all and (max-width: 930px) {
+   .s-modules-cards__item {
+      width: calc(100% - 20px);
+   }
+}
+
+@media all and (max-width: 600px) {
+   .s-modules-cards__item {
+      padding: 15px;
+   }
+
+   .s-modules-cards__labels {
+      margin-bottom: 20px;
+   }
+
+   .s-modules-cards__head {
+      gap: 10px;
+   }
+
+   .s-modules-cards__icon {
+      width: 60px;
+      height: 60px;
+   }
+
+   .s-modules-cards__title {
+      font-size: 18px;
+   }
+
+   .s-modules-cards__text {
+      font-size: 16px;
+   }
+}

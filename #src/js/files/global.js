@@ -104,6 +104,7 @@ window.addEventListener('DOMContentLoaded', function () {
 });
 
 
+// about page
 document.addEventListener("DOMContentLoaded", () => {
 	const items = document.querySelectorAll(".s-modules-cards__item");
 
@@ -131,3 +132,82 @@ document.addEventListener("DOMContentLoaded", () => {
 			.forEach(d => d.classList.remove("show"));
 	});
 });
+
+
+
+const cards = document.querySelectorAll('.model-scheme-cards__item');
+
+// Открываем первую карточку
+if (cards.length > 0) {
+	cards[0].classList.add('show');
+
+	const firstDropdown = cards[0].querySelector('.model-scheme-cards__dropdown');
+	if (firstDropdown) {
+		firstDropdown.classList.add('show');
+	}
+}
+
+cards.forEach(card => {
+	card.addEventListener('click', () => {
+		// если уже открыта — ничего не делаем
+		if (card.classList.contains('show')) return;
+
+		// закрываем все
+		cards.forEach(c => {
+			c.classList.remove('show');
+			const d = c.querySelector('.model-scheme-cards__dropdown');
+			if (d) d.classList.remove('show');
+		});
+
+		// открываем текущую
+		card.classList.add('show');
+
+		const dropdown = card.querySelector('.model-scheme-cards__dropdown');
+		if (dropdown) {
+			dropdown.classList.add('show');
+		}
+	});
+});
+
+// Карточки сотрудников
+const staffCards = document.querySelectorAll('.staff-new-cards__item');
+const staffBtn = document.querySelector('.staff-block-more-btn .button1');
+
+function getVisibleCount() {
+	const width = window.innerWidth;
+
+	if (width >= 1251) return 6;
+	if (width >= 931) return 4;
+	return 2;
+}
+
+function updateCards() {
+	const visibleCount = getVisibleCount();
+
+	staffCards.forEach((card, index) => {
+		if (index < visibleCount) {
+			card.classList.add('visible');
+		} else {
+			card.classList.remove('visible');
+		}
+	});
+
+	// скрытие кнопки
+	if (staffCards.length <= visibleCount) {
+		staffBtn.style.display = 'none';
+	} else {
+		staffBtn.style.display = 'block';
+	}
+}
+
+// показать все карточки
+staffBtn.addEventListener('click', () => {
+	staffCards.forEach(card => card.classList.add('visible'));
+	staffBtn.style.display = 'none';
+});
+
+// обновление при ресайзе
+window.addEventListener('resize', updateCards);
+
+// инициализация
+updateCards();

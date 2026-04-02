@@ -2,12 +2,14 @@
 	position: relative;
 	padding: 70px 0;
 	background: #fff;
+
 	&__desctop {
 		@media all and (max-width: 930px) {
 			display: none;
 			visibility: hidden;
 		}
 	}
+
 	&__mobile {
 		@media all and (min-width: 931px) {
 			display: none;
@@ -20,6 +22,7 @@
 	display: flex;
 	flex-wrap: wrap;
 	margin: 0 -15px;
+
 	&__item {
 		width: calc(33.33% - 30px);
 		margin: 15px;
@@ -28,21 +31,26 @@
 		position: relative;
 		border-radius: 4px;
 		transition: all .3s ease;
+
 		&:hover {
 			background: #457ADF;
+
 			.security-benefits-cards__dropdown {
 				top: 95%;
 				opacity: 1;
 				visibility: visible;
 			}
+
 			.security-benefits-cards__title {
 				color: #fff;
 			}
+
 			.more-button {
 				color: #fff;
 			}
 		}
 	}
+
 	&__icon {
 		width: 70px;
 		height: 70px;
@@ -53,12 +61,14 @@
 		background: #fff;
 		border-radius: 250px;
 		margin-bottom: 20px;
+
 		img {
 			max-width: 100%;
 			max-height: 100%;
 			object-fit: contain;
 		}
 	}
+
 	&__title {
 		color: #212121;
 		font-size: 22px;
@@ -66,9 +76,11 @@
 		font-weight: 700;
 		margin-bottom: 10px;
 	}
+
 	&__button {
 		margin-top: auto;
 	}
+
 	&__dropdown {
 		position: absolute;
 		left: 10px;
@@ -85,11 +97,14 @@
 		font-size: 16px;
 		line-height: 24px;
 		font-weight: 400;
+
 		ul {
 			padding-left: 20px;
+
 			li {
 				list-style: disc;
 				margin: 4px 0;
+
 				&::marker {
 					color: #457ADF;
 				}
@@ -102,11 +117,13 @@
 	.security-benefits-cards {
 		margin: -10px;
 	}
+
 	.security-benefits-cards__item {
 		width: calc(50% - 20px);
-    margin: 10px;
+		margin: 10px;
 		padding: 20px;
 	}
+
 	.security-benefits-cards__title {
 		font-size: 20px;
 		line-height: 22px;
@@ -116,7 +133,7 @@
 @media all and (max-width: 930px) {
 	.security-benefits-cards__dropdown {
 		position: relative;
-		top: 0!important;
+		top: 0 !important;
 		left: 0;
 		right: 0;
 		opacity: 1;
@@ -126,12 +143,15 @@
 		box-shadow: none;
 		background: transparent;
 	}
-	.security-benefits-cards__item  {
+
+	.security-benefits-cards__item {
 		&:hover {
 			background: #EFF5FF;
+
 			.security-benefits-cards__title {
 				color: #212121;
 			}
+
 			.more-button {
 				color: #457ADF;
 			}

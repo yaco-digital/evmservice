@@ -110,3 +110,73 @@
       }
    }
 }
+
+@media all and (max-width: 1250px) {
+   .history-cards__year {
+      font-size: 40px;
+      padding-left: 30px;
+      width: 140px;
+   }
+
+   .history-cards__item {
+      gap: 20px;
+   }
+
+   .history-cards__body {
+      gap: 30px;
+      padding: 20px;
+   }
+
+   .history-cards__title {
+      font-size: 20px;
+      line-height: 130%;
+   }
+
+   .history-cards__image {
+      width: 320px;
+   }
+
+   .history-cards__content {
+      font-size: 16px;
+      line-height: 130%;
+   }
+}
+
+@media all and (max-width: 930px) {
+   .history-cards__body {
+      flex-direction: column-reverse;
+      gap: 20px;
+   }
+
+   .history-cards__image {
+      width: 100%;
+   }
+}
+
+@media all and (max-width: 600px) {
+   .history-cards__year {
+      font-size: 20px;
+      padding-left: 20px;
+      width: 70px;
+   }
+
+   .history-cards__item {
+      gap: 10px;
+   }
+
+   .history-cards__body {
+      padding: 10px;
+   }
+
+   .history-cards__image {
+      min-height: 80px;
+   }
+
+   .history-cards__title {
+      font-size: 16px;
+   }
+
+   .history-cards__content {
+      font-size: 14px;
+   }
+}

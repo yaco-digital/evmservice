@@ -42,3 +42,31 @@
       margin-bottom: 0;
    }
 }
+
+@media all and (max-width: 1250px) {
+   .numbers-new-cards__item {
+      padding: 20px;
+   }
+}
+
+@media all and (max-width: 930px) {
+   .numbers-new-cards__item {
+      width: calc(50% - 20px);
+   }
+}
+
+@media all and (max-width: 600px) {
+   .numbers-new-cards__item {
+      width: calc(100% - 20px);
+   }
+
+   .numbers-new-cards__value {
+      font-size: 40px;
+      line-height: 120%;
+   }
+
+   .numbers-new-cards__title {
+      font-size: 18px;
+      line-height: 120%;
+   }
+}
